@@ -1,4 +1,3 @@
-# Command Line Options
 Below is a list of supported command line options:
 
 ## General Options
