@@ -77,13 +77,16 @@ Below is a list of supported command line options:
 
 Supported preferences:
 
-| Key               | Accepted Values       |
-|-------------------|-----------------------|
-| `foregroundColor` | Any color (see below) |
-| `backgroundColor` | Any color (see below) |
-| `playedColor`     | Any color (see below) |
-| `dynamicIcon`     | `true` or `false`     |
-| `highContrast`    | `true` or `false`     |
+| Key                | Accepted Values                        |
+|--------------------|----------------------------------------|
+| `foregroundColor`  | Any color (see below)                  |
+| `backgroundColor`  | Any color (see below)                  |
+| `playedColor`      | Any color (see below)                  |
+| `dynamicIcon`      | `true` or `false`                      |
+| `highContrast`     | `true` or `false`                      |
+| `notifications`    | `always`, `when_minimized`, or `never` |
+| `mono`             | `true` or `false`                      |
+| `disableSmoothing` | `true` or `false`                      |
 
 ### Defining Colors
 Colors can be a hex color code (e.g. `#ff8000` for orange) or one of the following pre-defined values:
