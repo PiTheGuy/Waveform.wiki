@@ -25,12 +25,6 @@ Below is a list of supported command line options:
 - **`targetFrameRate`** *(Integer)*  
   Sets the target frame rate for the visualization
 
-- **`mono`**  
-  Disables multi-channel visualization and forces mono output.
-
-- **`raw`**  
-  Displays raw data instead of applying smoothing functions.
-
 ---
 
 ## Playback Options
